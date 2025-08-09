@@ -105,7 +105,7 @@ const config = {
   node: false,
   optimization: {
     minimizer: [
-      new TerserPlugin({ terserOptions })
+      // new TerserPlugin({ terserOptions })
     ],
     nodeEnv: false
   },

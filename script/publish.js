@@ -83,7 +83,8 @@ function minifyHTML(content) {
 }
 
 function minifyJS(content) {
-  return terser(content, terserOptions).code
+  return content
+  // return terser(content, terserOptions).code
 }
 
 function publishPackage() {
